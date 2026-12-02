@@ -495,7 +495,11 @@ public final class CustomDiscsPlugin extends JavaPlugin implements Listener, Tab
         );
 
         BukkitTask task = Bukkit.getScheduler().runTaskLater(this, () -> {
-            loc.getWorld().stopSound(net.kyori.adventure.sound.SoundStop.named(soundKey(d)));
+            loc.getWorld().stopSound(
+    net.kyori.adventure.sound.SoundStop.named(
+        net.kyori.adventure.key.Key.key(soundKey(d))
+    )
+);
             active.remove(locKey(loc));
 
             Block b = loc.getBlock();
@@ -521,7 +525,11 @@ public final class CustomDiscsPlugin extends JavaPlugin implements Listener, Tab
         Disc d = discs.get(id);
 
         if (d != null) {
-            loc.getWorld().stopSound(soundKey(d));
+            loc.getWorld().stopSound(
+    net.kyori.adventure.sound.SoundStop.named(
+        net.kyori.adventure.key.Key.key(soundKey(d))
+    )
+);
         }
     }
 
