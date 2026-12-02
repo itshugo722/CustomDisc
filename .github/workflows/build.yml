@@ -25,11 +25,12 @@ jobs:
           gradle-version: '9.1.0'
 
       - name: Build plugin
+        working-directory: CustomDiscs
         run: gradle build
 
       - name: Upload JAR
         uses: actions/upload-artifact@v4
         with:
           name: CustomDiscs-JAR
-          path: build/libs/*.jar
+          path: CustomDiscs/build/libs/*.jar
           if-no-files-found: error
