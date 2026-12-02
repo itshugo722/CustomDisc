@@ -1,0 +1,16 @@
+name: CustomDiscs
+version: 0.1.0
+main: com.example.customdiscs.CustomDiscsPlugin
+api-version: '26.2'
+description: Folder-driven custom music discs for Paper.
+commands:
+  disc:
+    description: CustomDiscs commands
+    usage: /disc help
+permissions:
+  customdiscs.admin:
+    description: Allows reloading CustomDiscs.
+    default: op
+  customdiscs.give:
+    description: Allows giving discs to other players.
+    default: op

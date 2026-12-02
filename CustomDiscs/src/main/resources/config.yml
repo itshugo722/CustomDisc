@@ -1,0 +1,26 @@
+# CustomDiscs main configuration
+# Put MP3 files in plugins/CustomDiscs/music/ and restart or use /disc reload.
+
+# Convert MP3 files to OGG using FFmpeg installed on the server machine.
+audio-conversion: true
+
+# Executable name or absolute path. Examples: ffmpeg, /usr/bin/ffmpeg
+ffmpeg-command: ffmpeg
+
+# Generate a resource pack ZIP in plugins/CustomDiscs/resourcepack/.
+generate-resource-pack: true
+
+# Public players can use /disc get <name> to obtain discs.
+public-disc-get: true
+
+# Play-count tracking.
+track-statistics: true
+
+# Default sound volume for jukebox playback (0.0 to 1.0).
+jukebox-volume: 1.0
+
+# Default sound pitch.
+jukebox-pitch: 1.0
+
+# Resource-pack format for Minecraft 26.2.
+resource-pack-format: 88
